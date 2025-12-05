@@ -1,0 +1,63 @@
+.filtros-sidebar {
+    position: sticky;
+    top: var(--spacing-md);
+    padding: calc(var(--spacing-md) * 1.5);  /* MÁS ESPACIO INTERNO */
+    min-width: 300px; /* un poco más ancho y cómodo */
+    height: fit-content;
+    box-shadow: var(--shadow-deep);
+    border-radius: 12px; /* toque más profesional */
+}
+
+/* Título del panel */
+.filtros-sidebar h3 {
+    color: var(--color-secondary);
+    margin-bottom: calc(var(--spacing-lg) * 1.2); 
+    border-bottom: 2px solid rgba(255, 255, 255, 0.18);
+    padding-bottom: var(--spacing-sm);
+    font-size: 1.7em; /* un poco más grande */
+    letter-spacing: 0.5px;
+}
+
+/* Cada bloque del filtro */
+.filter-group {
+    margin-bottom: calc(var(--spacing-md) * 1.6); /* MÁS ESPACIADO ENTRE GRUPOS */
+}
+
+/* Etiqueta del filtro */
+.filter-group label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: var(--spacing-sm); /* un poco más de aire */
+    font-size: 1.05em;
+    color: var(--color-text-primary);
+}
+
+/* Select mejor presentado */
+.filter-group select {
+    appearance: none;
+    padding: 0.7rem 0.9rem; /* más cómodo */
+    border-radius: 8px;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-surface);
+    font-size: 0.95em;
+    margin-top: 3px;
+    cursor: pointer;
+}
+
+.filtros-sidebar button {
+    width: 70%;
+    margin-top: calc(var(--spacing-md) * 0.6);
+    padding: 0.55rem 0.8rem;   
+    background-color: var(--color-delete);
+    border-radius: 8px;       
+    font-weight: 700;
+    font-size: 1rem;        
+    text-transform: capitalize;
+    letter-spacing: 0.2px;
+}
+
+.filtros-sidebar button:hover {
+    background-color: #b91c1c;
+    transform: scale(1.02);
+    transition: 0.2s ease;
+}

@@ -1,0 +1,63 @@
+/* ======================================================= */
+/* HOME.CSS - PÁGINA DE BIENVENIDA ESTILIZADA */
+/* ======================================================= */
+
+.home-container {
+    /* Usamos el contenedor glass-container y lo centramos */
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    
+    /* CLAVE: Gran separación superior (Usamos --spacing-xl de global.css)
+       para despegar el contenido de la barra de navegación fija (Header). */
+    margin-top: 140px;
+}
+
+.home-title {
+    /* El h1 ya está definido en global.css (color accent/púrpura), aquí solo aseguramos margen */
+    margin-bottom: var(--spacing-sm);
+}
+
+.home-subtitle {
+    font-size: 1.25em;
+    color: var(--color-text-primary);
+    /* Gran separación con los botones de acción */
+    margin-bottom: var(--spacing-lg); 
+}
+
+.home-links {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-md); /* Espacio entre los dos botones */
+    padding-top: var(--spacing-sm);
+}
+
+/* * Los estilos .btn-primary y .btn-secondary ya están definidos en global.css
+ * con sus respectivos efectos hover/glow.
+ * Aquí simplemente aseguramos que los enlaces tengan la apariencia de botón.
+ */
+.home-links .btn-primary,
+.home-links .btn-secondary {
+    /* Resetea la decoración de enlace para que parezca un botón */
+    text-decoration: none; 
+    /* Aseguramos que la base del botón sea visible */
+    display: inline-block;
+}
+
+
+/* --- Media Queries --- */
+@media (max-width: 768px) {
+    .home-container {
+        /* Reducimos el margen superior en móvil */
+        margin-top: var(--spacing-lg);
+        /* Permite que ocupe más espacio horizontalmente en pantallas pequeñas */
+        max-width: 95%; 
+    }
+    
+    .home-links {
+        /* Apilamos los botones verticalmente para móvil */
+        flex-direction: column;
+        gap: var(--spacing-sm);
+    }
+}

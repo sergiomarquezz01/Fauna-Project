@@ -1,0 +1,266 @@
+/* ============================================================
+   ZOO MANAGEMENT SYSTEM - PREMIUM THEME
+   Diseño profesional, limpio, inspirado en naturaleza real.
+   ============================================================ */
+
+:root {
+    --zoo-primary: #2e7d32;          /* Verde selva */
+    --zoo-secondary: #4e342e;        /* Marrón madera */
+    --zoo-accent: #a5d6a7;           /* Verde suave */
+    --zoo-warning: #f9a825;          /* Amarillo naturaleza */
+    --zoo-danger: #c62828;           /* Rojo alerta */
+    --zoo-background: #f1f8e9;       /* Verde muy claro */
+    --zoo-surface: #ffffff;          /* Cards */
+    --zoo-surface-alt: #e8f5e9;      /* Fondos alternos */
+    --zoo-text-main: #1b5e20;        /* Texto principal */
+    --zoo-text-alt: #4e342e;         /* Texto secundario */
+    --zoo-border: #c8e6c9;           /* Borde suave */
+    --zoo-font: 'Inter', sans-serif;
+}
+
+/* -----------------------------------------
+   BASE
+----------------------------------------- */
+body {
+    margin: 0;
+    background-color: var(--zoo-background);
+    font-family: var(--zoo-font);
+    color: var(--zoo-text-main);
+    line-height: 1.6;
+    padding-top: 70px;
+}
+
+/* Container */
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+/* -----------------------------------------
+   NAVBAR – efecto "eco-premium"
+----------------------------------------- */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: linear-gradient(90deg, var(--zoo-primary), var(--zoo-secondary));
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 25px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+}
+
+.navbar-brand {
+    font-size: 1.7rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.navbar-brand a {
+    color: white;
+    text-decoration: none;
+}
+
+.navbar-links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-link {
+    color: white;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: all 0.25s;
+}
+
+.nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* -----------------------------------------
+   BUTTONS – estilo profesional
+----------------------------------------- */
+.btn {
+    padding: 0.75rem 1.4rem;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background-color: var(--zoo-primary);
+    color: white;
+}
+
+.btn-secondary {
+    background-color: var(--zoo-secondary);
+    color: white;
+}
+
+.btn-accent {
+    background-color: var(--zoo-accent);
+    color: var(--zoo-text-main);
+}
+
+.btn-warning {
+    background-color: var(--zoo-warning);
+    color: #3e2723;
+}
+
+/* -----------------------------------------
+   CARDS – estilo moderno
+----------------------------------------- */
+.card {
+    background-color: var(--zoo-surface);
+    padding: 1.8rem;
+    border-radius: 1rem;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.06);
+    margin-bottom: 2rem;
+    border: 1px solid var(--zoo-border);
+    transition: 0.25s ease;
+}
+
+.card:hover {
+    box-shadow: 0 12px 22px rgba(0,0,0,0.09);
+}
+
+/* -----------------------------------------
+   PAGE HEADERS
+----------------------------------------- */
+.page-title {
+    font-size: 2.3rem;
+    font-weight: 800;
+    color: var(--zoo-primary);
+    margin-bottom: 1rem;
+}
+
+.page-subtitle {
+    font-size: 1.15rem;
+    color: var(--zoo-text-alt);
+}
+
+/* -----------------------------------------
+   FORMULARIOS
+----------------------------------------- */
+.form-card {
+    background: var(--zoo-surface);
+    padding: 2rem;
+    border-radius: 1rem;
+    border: 1px solid var(--zoo-border);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: var(--zoo-secondary);
+    margin-bottom: 0.4rem;
+    display: block;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border-radius: 8px;
+    border: 1px solid var(--zoo-border);
+    background-color: var(--zoo-surface-alt);
+    transition: all 0.25s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--zoo-primary);
+    box-shadow: 0 0 0 3px rgba(46,125,50,0.25);
+    outline: none;
+}
+
+/* -----------------------------------------
+   TABLAS
+----------------------------------------- */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--zoo-surface);
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 1.5rem;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+}
+
+.data-table th {
+    background-color: var(--zoo-primary);
+    color: white;
+    padding: 1rem;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+.data-table td {
+    padding: 1rem;
+    border-bottom: 1px solid var(--zoo-border);
+}
+
+.data-table tr:hover {
+    background-color: #e8f5e9;
+}
+
+/* -----------------------------------------
+   RESPONSIVE
+----------------------------------------- */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .navbar-links {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .data-table thead {
+        display: none;
+    }
+
+    .data-table tr,
+    .data-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .data-table td {
+        text-align: right;
+        padding-left: 50%;
+        position: relative;
+    }
+
+    .data-table td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 15px;
+        font-weight: 700;
+        color: var(--zoo-secondary);
+    }
+
+    .page-title {
+        font-size: 1.8rem;
+    }
+}
